@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Dataset
+data/
+
+# Model Checkpoints
+artifacts/checkpoints/
+*.pt
+*.pth
+
+# Keep required artifacts
+!artifacts/vocab.json
+!artifacts/preprocessing_config.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep experiment results
+# results/

@@ -1,0 +1,107 @@
+{
+    "model": "Original BiLSTM",
+    "checkpoint": "artifacts/checkpoints/bilstm_best.pt",
+    "data_used": "validation_only",
+    "validation_samples": 2402,
+    "rule": "predict q if P(q) >= threshold; otherwise argmax among pos, neu, neg",
+    "baseline_argmax": {
+        "accuracy": 0.697751873438801,
+        "macro_f1": 0.5806785247683649,
+        "weighted_f1": 0.6895112889998467,
+        "q_precision": 0.4117647058823529,
+        "q_recall": 0.34146341463414637,
+        "q_f1": 0.37333333333333335,
+        "q_support": 41
+    },
+    "best_by_macro_f1": {
+        "threshold": 0.45,
+        "accuracy": 0.6973355537052456,
+        "macro_f1": 0.5804292314965241,
+        "weighted_f1": 0.6891211508520363,
+        "q_precision": 0.4117647058823529,
+        "q_recall": 0.34146341463414637,
+        "q_f1": 0.37333333333333335,
+        "q_support": 41.0,
+        "question_predicted": 34.0
+    },
+    "best_by_question_f1": {
+        "threshold": 0.45,
+        "accuracy": 0.6973355537052456,
+        "macro_f1": 0.5804292314965241,
+        "weighted_f1": 0.6891211508520363,
+        "q_precision": 0.4117647058823529,
+        "q_recall": 0.34146341463414637,
+        "q_f1": 0.37333333333333335,
+        "q_support": 41.0,
+        "question_predicted": 34.0
+    },
+    "selected_threshold_predictions": {
+        "threshold": 0.45,
+        "classification_report": {
+            "pos": {
+                "precision": 0.5972696245733788,
+                "recall": 0.4032258064516129,
+                "f1-score": 0.4814305364511692,
+                "support": 434.0
+            },
+            "neu": {
+                "precision": 0.7330935251798562,
+                "recall": 0.789922480620155,
+                "f1-score": 0.7604477611940299,
+                "support": 1290.0
+            },
+            "neg": {
+                "precision": 0.6817518248175183,
+                "recall": 0.7331240188383046,
+                "f1-score": 0.7065052950075643,
+                "support": 637.0
+            },
+            "q": {
+                "precision": 0.4117647058823529,
+                "recall": 0.34146341463414637,
+                "f1-score": 0.37333333333333335,
+                "support": 41.0
+            },
+            "accuracy": 0.6973355537052456,
+            "macro avg": {
+                "precision": 0.6059699201132766,
+                "recall": 0.5669339301360548,
+                "f1-score": 0.5804292314965241,
+                "support": 2402.0
+            },
+            "weighted avg": {
+                "precision": 0.6894520940452942,
+                "recall": 0.6973355537052456,
+                "f1-score": 0.6891211508520363,
+                "support": 2402.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                175,
+                200,
+                56,
+                3
+            ],
+            [
+                100,
+                1019,
+                156,
+                15
+            ],
+            [
+                15,
+                153,
+                467,
+                2
+            ],
+            [
+                3,
+                18,
+                6,
+                14
+            ]
+        ]
+    },
+    "test_set_used": false
+}

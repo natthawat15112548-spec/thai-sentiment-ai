@@ -1,0 +1,21 @@
+{
+  "dataset_path": "data\\processed\\wisesight_encoded",
+  "split_used": "train",
+  "label_used": "q",
+  "train_label_counts": {
+    "neu": 11790,
+    "pos": 3853,
+    "neg": 5489,
+    "q": 457
+  },
+  "actual_question_samples": 457,
+  "expected_question_samples": 457,
+  "count_matches_expected": true,
+  "has_question_mark_count": 19,
+  "has_question_marker_count": 413,
+  "has_negation_word_count": 56,
+  "mean_char_length": 47.34,
+  "median_char_length": 35.0,
+  "mean_token_length": 12.06,
+  "note": "Marker counts are heuristic aids for manual review only; no labels are changed."
+}

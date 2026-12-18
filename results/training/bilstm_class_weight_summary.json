@@ -1,0 +1,35 @@
+{
+    "model": "BiLSTM",
+    "training_method": "sqrt_inverse_frequency_class_weight",
+    "class_counts": {
+        "pos": 3853,
+        "neu": 11790,
+        "neg": 5489,
+        "q": 457
+    },
+    "class_weights": {
+        "pos": 0.7528531551361084,
+        "neu": 0.43038076162338257,
+        "neg": 0.63075852394104,
+        "q": 2.186007499694824
+    },
+    "best_epoch": 3,
+    "best_validation_macro_f1": 0.5735685219677553,
+    "epochs_completed": 6,
+    "checkpoint": "artifacts/checkpoints/bilstm_class_weight_best.pt",
+    "hyperparameters": {
+        "seed": 42,
+        "batch_size": 64,
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "embedding_dim": 128,
+        "hidden_dim": 128,
+        "num_layers": 1,
+        "bidirectional": true,
+        "dropout": 0.3,
+        "max_epochs": 10,
+        "patience": 3,
+        "loss": "CrossEntropyLoss",
+        "optimizer": "AdamW"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "model": "Original BiLSTM",
+    "checkpoint": "artifacts/checkpoints/bilstm_best.pt",
+    "split": "validation_only",
+    "validation_samples": 2402,
+    "true_question_samples": 41,
+    "predicted_question_samples": 34,
+    "correct_question_predictions": 14,
+    "question_to_neutral": 18,
+    "question_to_positive": 3,
+    "question_to_negative": 6,
+    "neutral_to_question": 14,
+    "test_set_used": false,
+    "note": "Token frequencies are exploratory and do not establish causal features."
+}
